@@ -35,10 +35,8 @@ date: 2026-12-14
 updated: 2026-12-14
 category: inbound-content
 excerpt: "One or two sentences (about 150 characters). Used on cards, meta description and RSS."
-author: Jane Doe
-authorRole: Head of Growth
-authorUrl: https://www.linkedin.com/in/example
-authorType: Person
+author: ConvertX
+authorType: Organization
 cover: /blog-images/your-post-title.jpg
 coverAlt: "Describe the image"
 translation: slug-of-the-vi-version
@@ -68,10 +66,10 @@ Opening paragraph that answers the title.
 | `updated` | no | Last meaningful update, `YYYY-MM-DD`. Defaults to `date`. Update it when you change facts. |
 | `category` | yes | One of the category slugs below. |
 | `excerpt` | yes | Summary for cards, meta description, social and RSS. |
-| `author` | yes | Visible byline and structured data. Use a real person or `ConvertX Team`. |
+| `author` | no | Visible byline and structured data. Defaults to `ConvertX`. Posts are bylined ConvertX unless a named author is agreed. |
 | `authorRole` | no | Shown after the name. |
 | `authorUrl` | no | Links the author name (profile page). |
-| `authorType` | no | `Person` (default) or `Organization`. |
+| `authorType` | no | `Person` or `Organization`. Defaults to `Organization` when the author is `ConvertX` (or omitted), otherwise `Person`. |
 | `cover`, `coverAlt` | no | Image path (starts with `/` or `https://`). `coverAlt` is required when `cover` is set. |
 | `translation` | no | Slug of the same post in the other language. Adds hreflang pairs and the language switch. Set it on both files. |
 | `tldr` | recommended | List of bullets, rendered as "Key takeaways" near the top. |
@@ -138,11 +136,10 @@ To unpublish, set `draft: true` or remove the file. To correct a post, edit it a
 - **Headings**: use `##` and `###` in order, with descriptive text (a question or a clear topic), never "Introduction".
 - **Facts**: state only what ConvertX can support. No invented client names, results, quotes or numbers. Name the source and date for any statistic, and link approved case studies.
 - **Freshness**: keep `updated` honest. The visible dates and the structured data both use it.
-- **Author**: use a real byline with `authorRole`. Anonymous posts are less trusted by readers and AI systems.
+- **Author**: the default byline is `ConvertX` (`author: ConvertX`, `authorType: Organization`). Keep it unless a named author is agreed; if you use a named person, add `authorRole`.
 - **Links**: link to related ConvertX pages (solutions, pricing, case studies) with descriptive anchor text.
 
 ## Not included yet
 
 - Pagination (all posts are listed on one page).
 - Per-author pages and tag pages.
-- A Blog link in the nav or footer of the existing static pages (it would change approved pages; add it in a separate PR when approved).

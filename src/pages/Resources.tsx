@@ -153,14 +153,17 @@ export default function Resources() {
             <Link to="/" className="flex items-center">
               <img src="https://i.ibb.co/ynwgXj1L/Logo-Convertx.png" alt="ConvertX Logo" className="h-10 w-auto" referrerPolicy="no-referrer" />
             </Link>
-            <div className="hidden md:flex items-center gap-8">
-              <Link to="/" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">
+            <div className="flex items-center gap-6 md:gap-8">
+              <Link to="/" className="hidden md:block text-slate-600 hover:text-emerald-600 font-medium transition-colors">
                 Trang chủ
               </Link>
+              <a href="/blog" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">
+                Blog
+              </a>
               <Link to="/webinar" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">
                 Sự kiện
               </Link>
-              <a href="#resources-list" className="bg-emerald-500 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-emerald-600 transition-colors shadow-lg shadow-emerald-500/30">
+              <a href="#resources-list" className="hidden md:inline-flex bg-emerald-500 text-white px-6 py-2.5 rounded-full font-semibold hover:bg-emerald-600 transition-colors shadow-lg shadow-emerald-500/30">
                 Khám phá ngay
               </a>
             </div>
@@ -266,7 +269,7 @@ export default function Resources() {
       <footer className="bg-slate-900 py-8 border-t border-slate-800 text-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <p className="text-slate-500 text-sm">
-            © {new Date().getFullYear()} ConvertX. All rights reserved.
+            <a href="/blog" className="hover:text-white transition-colors">Blog</a> · © {new Date().getFullYear()} ConvertX. All rights reserved.
           </p>
         </div>
       </footer>

@@ -6,7 +6,7 @@ date: 2026-12-14
 updated: 2026-12-14
 category: inbound-content
 excerpt: "SAMPLE DRAFT. Shows the post format: frontmatter, key takeaways, headings and FAQ. It is excluded from the build."
-author: ConvertX Team
+author: ConvertX
 authorType: Organization
 translation: bai-viet-mau
 draft: true

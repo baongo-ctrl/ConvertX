@@ -251,8 +251,9 @@ function loadPosts() {
       if (!CAT_BY_SLUG.has(str('category'))) err(`\`category\` must be one of: ${CATEGORIES.map((c) => c.slug).join(', ')}`);
       if (!str('excerpt')) err('`excerpt` is required (used as meta description)');
       else if (str('excerpt').length > 200) warnings.push(`${rel}: excerpt is ${str('excerpt').length} chars; aim for 160 or less`);
-      if (!str('author')) err('`author` is required');
-      const authorType = str('authorType') || 'Person';
+      // Default byline is the organisation: author "ConvertX", authorType Organization.
+      const author = str('author') || 'ConvertX';
+      const authorType = str('authorType') || (author === 'ConvertX' ? 'Organization' : 'Person');
       if (!['Person', 'Organization'].includes(authorType)) err('`authorType` must be Person or Organization');
       const cover = str('cover');
       if (cover && !(cover.startsWith('/') || cover.startsWith('https://'))) err('`cover` must start with / or https://');
@@ -288,7 +289,7 @@ function loadPosts() {
         updated,
         category: str('category'),
         excerpt: str('excerpt'),
-        author: str('author'),
+        author,
         authorRole: str('authorRole'),
         authorUrl: str('authorUrl'),
         authorType,

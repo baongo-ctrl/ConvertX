@@ -6,7 +6,7 @@ date: 2026-12-14
 updated: 2026-12-14
 category: inbound-content
 excerpt: "BẢN NHÁP MẪU. Minh họa định dạng bài viết: frontmatter, tóm tắt nhanh, tiêu đề và FAQ. File này không được đưa vào bản build."
-author: ConvertX Team
+author: ConvertX
 authorType: Organization
 translation: sample-post-format
 draft: true
