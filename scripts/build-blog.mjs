@@ -95,7 +95,7 @@ const LANGS = {
     locale: 'en_US',
     base: '/blog',
     home: '/en',
-    cta: '/en/solutions/vietnam-saas-growth#contact',
+    cta: '/en/pricing',
     dateLocale: 'en-US',
     t: {
       blogName: 'ConvertX Blog',
