@@ -14,6 +14,9 @@
  *   BLOG_INCLUDE_DRAFTS=1   also render posts with `draft: true`
  *   BLOG_CONTENT_DIR=path   read posts from another folder (default content/blog)
  *   BLOG_DIST_DIR=path      write into another folder (default dist)
+ *   BLOG_INCLUDE_FUTURE=1   also render scheduled posts (date after today, Asia/Saigon)
+ *   BLOG_NOW=YYYY-MM-DD     pretend "today" is this date (Asia/Saigon), for testing
+ *   BLOG_NOW=<ISO datetime> pretend the current time is this instant (converted to Asia/Saigon)
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -25,6 +28,22 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT_DIR = path.resolve(process.env.BLOG_CONTENT_DIR || path.join(ROOT, 'content/blog'));
 const DIST = path.resolve(process.env.BLOG_DIST_DIR || path.join(ROOT, 'dist'));
 const INCLUDE_DRAFTS = process.env.BLOG_INCLUDE_DRAFTS === '1';
+const INCLUDE_FUTURE = process.env.BLOG_INCLUDE_FUTURE === '1';
+const TZ = 'Asia/Saigon';
+
+/** Calendar date (YYYY-MM-DD) in Asia/Saigon for an instant. */
+function saigonDate(d) {
+  return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+}
+function resolveToday() {
+  const v = (process.env.BLOG_NOW || '').trim();
+  if (!v) return saigonDate(new Date());
+  if (DATE_RE.test(v) && validDate(v)) return v;
+  const d = new Date(v);
+  if (!Number.isNaN(d.getTime()) && /T/.test(v)) return saigonDate(d);
+  console.error(`[blog] BLOG_NOW must be YYYY-MM-DD or an ISO date-time, got "${v}"`);
+  process.exit(1);
+}
 const CHECK_ONLY = process.argv.includes('--check');
 
 const SITE = 'https://convertx.biz';
@@ -315,11 +334,46 @@ function loadPosts() {
 
 /* ------------------------------------------------------------------ markdown */
 
-function renderMarkdown(md) {
+/**
+ * Links from a published post to a blog post that is not published yet (scheduled, or a draft)
+ * are rendered as plain text, so readers never land on a 404. The link comes back automatically
+ * on the first build after the target is published. blog:check lists these links as warnings.
+ */
+function unpublishedBlogTarget(href, ctx) {
+  if (!ctx) return null;
+  let h = String(href || '').trim();
+  if (h.startsWith(SITE)) h = h.slice(SITE.length);
+  if (!h.startsWith('/')) return null;
+  h = h.split('#')[0].split('?')[0].replace(/\/+$/, '');
+  const m = h.match(/^\/(vi\/)?blog\/([^/]+)$/);
+  if (!m) return null;
+  const lang = m[1] ? 'vi' : 'en';
+  const slug = decodeURIComponent(m[2]);
+  if (RESERVED_SLUGS.has(slug) || slug === 'rss.xml') return null;
+  const key = `${lang}/${slug}`;
+  if (ctx.publishedKeys.has(key)) return null;
+  const target = ctx.allPosts.find((x) => `${x.lang}/${x.slug}` === key);
+  if (!target) return null; // unknown slug: leave as is (reported separately)
+  return { target, reason: target.draft ? 'draft' : `scheduled for ${target.date}` };
+}
+function linkRenderer(ctx) {
+  return {
+    link({ href, title, tokens }) {
+      const hit = unpublishedBlogTarget(href, ctx);
+      const text = this.parser.parseInline(tokens);
+      if (hit) {
+        return text;
+      }
+      return `<a href="${esc(href)}"${title ? ` title="${esc(title)}"` : ''}>${text}</a>`;
+    },
+  };
+}
+function renderMarkdown(md, ctx) {
   const used = new Set();
   const marked = new Marked({
     gfm: true,
     renderer: {
+      ...linkRenderer(ctx),
       heading({ tokens, depth, text }) {
         const inner = this.parser.parseInline(tokens);
         let id = slugifyHeading(plain(inner) || text);
@@ -333,7 +387,7 @@ function renderMarkdown(md) {
   });
   return marked.parse(md);
 }
-const renderInline = (s) => new Marked({ gfm: true }).parseInline(s);
+const renderInline = (s, ctx) => new Marked({ gfm: true, renderer: linkRenderer(ctx) }).parseInline(s);
 
 /* ------------------------------------------------------------------ page chrome */
 
@@ -648,7 +702,7 @@ function renderPost(p, ctx) {
   if (tr) alternates.push({ hreflang: other, path: postPath(other, tr.slug) });
   alternates.push({ hreflang: 'x-default', path: tr ? postPath('en', lang === 'en' ? p.slug : tr.slug) : postPath(lang, p.slug) });
 
-  const bodyHtml = renderMarkdown(p.body);
+  const bodyHtml = renderMarkdown(p.body, ctx);
   const words = plain(bodyHtml).split(/\s+/).filter(Boolean).length;
   const minutes = Math.max(1, Math.ceil(words / 200));
   const catName = catLabel(p.category, lang);
@@ -696,11 +750,11 @@ function renderPost(p, ctx) {
   }
 
   const tldr = p.tldr.length
-    ? `<section class="tldr" aria-labelledby="tldr-h"><h2 id="tldr-h">${esc(t.tldr)}</h2><ul>${p.tldr.map((x) => `<li>${renderInline(x)}</li>`).join('')}</ul></section>`
+    ? `<section class="tldr" aria-labelledby="tldr-h"><h2 id="tldr-h">${esc(t.tldr)}</h2><ul>${p.tldr.map((x) => `<li>${renderInline(x, ctx)}</li>`).join('')}</ul></section>`
     : '';
   const faq = p.faq.length
     ? `<section class="faq-block" aria-labelledby="faq-h"><h2 id="faq-h">${esc(t.faq)}</h2>${p.faq
-        .map((f) => `<div class="faq-item"><h3>${esc(f.q)}</h3><p>${renderInline(f.a)}</p></div>`)
+        .map((f) => `<div class="faq-item"><h3>${esc(f.q)}</h3><p>${renderInline(f.a, ctx)}</p></div>`)
         .join('')}</section>`
     : '';
   const cover = p.cover
@@ -770,14 +824,14 @@ ${ctaHtml(lang)}`;
 
 /* ------------------------------------------------------------------ rss / sitemap / llms */
 
-function renderRss(lang, list) {
+function renderRss(lang, list, ctx) {
   const L = LANGS[lang];
   const last = list.reduce((m, p) => (p.updated > m ? p.updated : m), '1970-01-01');
   const items = list
     .slice(0, 50)
     .map((p) => {
       const link = urlFor(postPath(lang, p.slug));
-      const content = renderMarkdown(p.body).replace(/]]>/g, ']]&gt;');
+      const content = renderMarkdown(p.body, ctx).replace(/]]>/g, ']]&gt;');
       return `    <item>
       <title>${esc(p.title)}</title>
       <link>${link}</link>
@@ -872,11 +926,14 @@ function main() {
     for (const e of errors) console.error(`  - ${e}`);
     process.exit(1);
   }
-  const published = posts.filter((p) => INCLUDE_DRAFTS || !p.draft);
+  const TODAY = resolveToday();
+  const isFuture = (p) => p.date > TODAY;
+  const scheduled = posts.filter((p) => !p.draft && isFuture(p)).sort((a, b) => a.date.localeCompare(b.date) || a.slug.localeCompare(b.slug));
+  const published = posts.filter((p) => (INCLUDE_DRAFTS || !p.draft) && (INCLUDE_FUTURE || !isFuture(p)));
   const byLang = { en: [], vi: [] };
   for (const p of published) byLang[p.lang].push(p);
   for (const l of Object.keys(byLang)) byLang[l].sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
-  const ctx = { byLang, warnings };
+  const ctx = { byLang, warnings, allPosts: posts, publishedKeys: new Set(published.map((p) => `${p.lang}/${p.slug}`)), today: TODAY };
 
   const outputs = []; // { path, html, ...}
   const sitemapPages = [];
@@ -942,8 +999,37 @@ function main() {
     });
   }
 
-  const drafts = posts.length - published.length;
-  console.log(`[blog] ${published.length} published post(s) (en ${byLang.en.length}, vi ${byLang.vi.length}); ${drafts} draft(s) skipped`);
+  // links to unpublished blog posts (checked on every non-draft post, including scheduled ones)
+  for (const p of posts.filter((x) => !x.draft)) {
+    const texts = [p.body, ...p.faq.map((f) => f.a), ...p.tldr];
+    const found = new Set();
+    for (const t of texts) {
+      for (const m of t.matchAll(/\]\(\s*<?([^\s)>]+)/g)) found.add(m[1]);
+      for (const m of t.matchAll(/href=["']([^"']+)["']/g)) found.add(m[1]);
+    }
+    for (const href of found) {
+      const hit = unpublishedBlogTarget(href, ctx);
+      if (hit) {
+        const src = isFuture(p) && !INCLUDE_FUTURE ? 'scheduled ' : '';
+        warnings.push(`${p.file}: ${src}post links to ${hit.target.file} (${hit.reason}); the link is shown as plain text until that post is published`);
+      } else {
+        let h = href.startsWith(SITE) ? href.slice(SITE.length) : href;
+        const m = h.startsWith('/') ? h.split('#')[0].split('?')[0].replace(/\/+$/, '').match(/^\/(vi\/)?blog\/([^/]+)$/) : null;
+        if (m && !RESERVED_SLUGS.has(m[2]) && m[2] !== 'rss.xml' && !posts.some((x) => x.lang === (m[1] ? 'vi' : 'en') && x.slug === m[2]))
+          warnings.push(`${p.file}: links to ${href}, but no such blog post exists`);
+      }
+    }
+  }
+
+  const drafts = posts.filter((p) => p.draft).length;
+  console.log(`[blog] today ${TODAY} (${TZ}${process.env.BLOG_NOW ? ', from BLOG_NOW' : ''})`);
+  console.log(
+    `[blog] ${published.length} published post(s) (en ${byLang.en.length}, vi ${byLang.vi.length}); ${drafts} draft(s) skipped; ${scheduled.length} scheduled post(s)${INCLUDE_FUTURE ? ' (included: BLOG_INCLUDE_FUTURE=1)' : ` hidden`}`,
+  );
+  if (scheduled.length) {
+    console.log(`[blog] scheduled posts${INCLUDE_FUTURE ? '' : ' (hidden until their date)'}:`);
+    for (const p of scheduled) console.log(`  - ${p.date}  ${p.lang}  ${postPath(p.lang, p.slug)}  ${p.title}`);
+  }
   for (const w of warnings) console.warn(`[blog] warning: ${w}`);
   if (CHECK_ONLY) {
     console.log('[blog] --check OK (nothing written)');
@@ -958,8 +1044,8 @@ function main() {
   fs.rmSync(path.join(DIST, 'blog'), { recursive: true, force: true });
   fs.rmSync(path.join(DIST, 'vi/blog'), { recursive: true, force: true });
   for (const o of outputs) write(`${o.path}/index.html`, o.html);
-  write(rssPath('en').slice(1), renderRss('en', byLang.en));
-  if (byLang.vi.length) write(rssPath('vi').slice(1), renderRss('vi', byLang.vi));
+  write(rssPath('en').slice(1), renderRss('en', byLang.en, ctx));
+  if (byLang.vi.length) write(rssPath('vi').slice(1), renderRss('vi', byLang.vi, ctx));
   mergeSitemap(path.join(DIST, 'sitemap.xml'), sitemapPages);
   mergeLlms(path.join(DIST, 'llms.txt'), ctx);
   console.log(`[blog] wrote ${outputs.length} page(s), RSS, sitemap (+${sitemapPages.length} URL(s)), llms.txt -> ${path.relative(ROOT, DIST) || '.'}`);

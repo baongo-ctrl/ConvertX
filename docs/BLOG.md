@@ -113,6 +113,7 @@ npm install
 npm run blog:check                      # validate all posts, no output written
 npm run build                           # full build (drafts excluded)
 BLOG_INCLUDE_DRAFTS=1 npm run build     # include drafts to preview them
+BLOG_INCLUDE_FUTURE=1 npm run build     # include scheduled posts to preview them
 npm run preview                         # serve dist/
 ```
 
@@ -127,6 +128,67 @@ npm run preview                         # serve dist/
 5. Merge. Vercel deploys automatically, and the post, category page, RSS, sitemap and llms.txt update in the same build.
 
 To unpublish, set `draft: true` or remove the file. To correct a post, edit it and bump `updated`.
+
+## Scheduled publishing
+
+Posts can be merged ahead of time and go live on their `date`. Current plan: 2 posts a week, on Tuesday and Friday, starting 2026-12-18.
+
+### How it works
+
+- A post that is not a draft and whose frontmatter `date` is **later than today** is *scheduled*. It is committed like any other post, but the build leaves it out.
+- A scheduled post is hidden everywhere: the `/blog` and `/vi/blog` lists, category pages (an empty category keeps its empty state and `noindex`), the post URL itself (no page is generated, so it returns 404), `sitemap.xml`, `rss.xml`, `llms.txt`, the `Blog`/`ItemList` JSON-LD, and the "More from the blog" cards on other posts.
+- Because every production build re-evaluates "today", a scheduled post appears on the first build made on or after its date. The daily rebuild below makes that happen without anyone doing anything.
+- `draft: true` still wins: a draft is never published, whatever its date.
+
+### Timezone rule
+
+"Today" is the calendar date in **Asia/Saigon (UTC+7)**, not UTC and not the build server's zone. A post dated `2026-12-18` is still hidden at 23:59 on 2026-12-17 Saigon time and is published from 00:00 on 2026-12-18 Saigon time (17:00 UTC on the 17th). Dates are compared as `YYYY-MM-DD` strings.
+
+### Links to posts that are not published yet
+
+If a published post links in its text to a scheduled post (or a draft), the build shows that link as **plain text**, so readers never hit a 404. On the first build after the target post is published, the link turns back into a normal link automatically. `npm run blog:check` warns about every such link, including links inside scheduled posts, and also warns about links to blog slugs that do not exist at all.
+
+### Preview and testing
+
+```bash
+npm run blog:check                              # lists scheduled posts with their dates
+BLOG_NOW=2026-12-18 npm run blog:check          # pretend today is 2026-12-18 (Asia/Saigon)
+BLOG_NOW=2026-12-18 npm run build && npm run preview   # build as it will look on that date
+BLOG_INCLUDE_FUTURE=1 npm run build && npm run preview # preview every scheduled post now
+```
+
+- `BLOG_NOW=YYYY-MM-DD` sets "today". `BLOG_NOW` can also be an ISO date-time (for example `2026-12-17T17:00:00Z`), which is converted to the Asia/Saigon date. An invalid value stops the build.
+- `BLOG_INCLUDE_FUTURE=1` renders all scheduled posts regardless of date.
+- These are for local preview only. **Never set `BLOG_NOW` or `BLOG_INCLUDE_FUTURE` in Vercel**: they would publish scheduled posts early or hide posts.
+
+`npm run blog:check` prints, for example:
+
+```
+[blog] today 2026-12-14 (Asia/Saigon)
+[blog] 2 published post(s) (en 2, vi 0); 2 draft(s) skipped; 5 scheduled post(s) hidden
+[blog] scheduled posts (hidden until their date):
+  - 2026-12-18  en  /blog/...  ...
+```
+
+### Daily rebuild (Vercel Cron)
+
+- `vercel.json` has a cron: `{"path": "/api/blog-rebuild", "schedule": "0 23 * * *"}`. Vercel cron schedules are in **UTC**, so 23:00 UTC = **06:00 Asia/Saigon** the next day. On the Hobby plan a cron runs once a day, at some point within the scheduled hour (06:00 to 06:59 Saigon time).
+- Vercel calls `GET /api/blog-rebuild` (`api/blog-rebuild.js`) with `Authorization: Bearer <CRON_SECRET>`. The function rejects any other caller (401), then POSTs the deploy hook in `VERCEL_DEPLOY_HOOK_URL`, which starts a new production build of `main`. Neither secret is logged or returned.
+- Responses: 200 rebuild triggered; 401 missing or wrong secret; 405 not GET; 503 `CRON_SECRET` or `VERCEL_DEPLOY_HOOK_URL` not set; 502 the deploy hook failed.
+
+**One-time setup (not done by this PR; nothing in Vercel or GitHub settings has been changed):**
+
+1. Vercel project `convert-x` (baongo-ctrl account) > Settings > Git > Deploy Hooks: create a hook named e.g. `blog-daily-rebuild` for branch `main`. Copy the URL. *Who: someone with access to the Vercel project (Bao, or a member of the baongo-ctrl account).*
+2. Same project > Settings > Environment Variables, for **Production**: add `VERCEL_DEPLOY_HOOK_URL` = that URL, and `CRON_SECRET` = a long random string (e.g. `openssl rand -hex 32`). *Who: same as step 1.*
+3. Merge this PR and the deployment that follows registers the cron. *Who: Bao approves the merge.*
+4. Check: Vercel > project > Settings > Cron Jobs lists `/api/blog-rebuild` with the schedule. After 06:00–07:00 Saigon time the next day, check Vercel > Logs filtered to `/api/blog-rebuild` (expect `[blog-rebuild] rebuild triggered`), and Deployments, which should show a new Production deployment with source "Deploy Hook" around 06:00–07:00 Saigon time.
+5. Optional manual test: `curl -H "Authorization: Bearer $CRON_SECRET" https://convertx.biz/api/blog-rebuild` triggers one rebuild (it creates a production deployment, so do it only with Bao's OK).
+
+### Publish a post immediately
+
+- Set its `date` to today (Saigon time) or earlier, and make sure it is not `draft: true`. Merge to `main`; the merge itself triggers a production deploy, so the post is live as soon as that deploy finishes.
+- If a post is already on `main` with a future date and must go live now, change its `date` to today and merge, or redeploy after changing the date. Changing only the date in a commit that is merged triggers the deploy.
+- A scheduled post that should stay hidden longer: move its `date` forward. To pull a live post: set `draft: true` or remove the file.
 
 ## Writing for AI search (AIO)
 

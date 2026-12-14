@@ -175,5 +175,11 @@
       "source": "/resources",
       "destination": "/index.html"
     }
+  ],
+  "crons": [
+    {
+      "path": "/api/blog-rebuild",
+      "schedule": "0 23 * * *"
+    }
   ]
 }
