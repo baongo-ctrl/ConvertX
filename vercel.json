@@ -124,6 +124,30 @@
       "destination": "/en/solutions/consultancy-expert-firms/index.html"
     },
     {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/blog/category/:category",
+      "destination": "/blog/category/:category/index.html"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/blog/:slug/index.html"
+    },
+    {
+      "source": "/vi/blog",
+      "destination": "/vi/blog/index.html"
+    },
+    {
+      "source": "/vi/blog/category/:category",
+      "destination": "/vi/blog/category/:category/index.html"
+    },
+    {
+      "source": "/vi/blog/:slug",
+      "destination": "/vi/blog/:slug/index.html"
+    },
+    {
       "source": "/about",
       "destination": "/index.html"
     },
