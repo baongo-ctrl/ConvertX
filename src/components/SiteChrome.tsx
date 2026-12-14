@@ -59,6 +59,7 @@ export default function SiteChrome({ lang, onToggleLang, children }: SiteChromeP
               {lang === 'en' && <a href="/en/pricing" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Pricing</a>}
               <Link to="/webinar" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">{t.events}</Link>
               <Link to="/resources" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">{t.resources}</Link>
+              <a href="/blog" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Blog</a>
               <button
                 type="button"
                 onClick={onToggleLang}
@@ -96,6 +97,7 @@ export default function SiteChrome({ lang, onToggleLang, children }: SiteChromeP
               {lang === 'en' && <a href="/en/pricing" onClick={close} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 rounded-md">Pricing</a>}
               <Link to="/webinar" onClick={close} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 rounded-md">{t.events}</Link>
               <Link to="/resources" onClick={close} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 rounded-md">{t.resources}</Link>
+              <a href="/blog" onClick={close} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 rounded-md">Blog</a>
               <button type="button" onClick={() => { onToggleLang(); close(); }} className="w-full text-left px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 rounded-md">
                 {lang === 'vi' ? 'Switch to English' : 'Chuyển sang Tiếng Việt'}
               </button>
@@ -118,6 +120,7 @@ export default function SiteChrome({ lang, onToggleLang, children }: SiteChromeP
             </div>
             <ul className="space-y-3 text-sm">
               <li><Link to="/about" className="hover:text-white transition-colors">{t.about}</Link></li>
+              <li><a href="/blog" className="hover:text-white transition-colors">Blog</a></li>
               {lang === 'en' && <li><a href="/en/pricing" className="hover:text-white transition-colors">Pricing</a></li>}
               <li><a href="/#contact" className="hover:text-white transition-colors">{t.contact}</a></li>
               <li><Link to="/privacy" className="hover:text-white transition-colors">{t.privacy}</Link></li>

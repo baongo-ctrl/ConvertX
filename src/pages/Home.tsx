@@ -800,6 +800,7 @@ export default function Home() {
               <a href="#testimonials" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">{t.nav.testimonials}</a>
               <Link to="/resources" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">{t.nav.resources}</Link>
               <Link to="/webinar" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">{lang === 'vi' ? 'Sự kiện' : 'Events'}</Link>
+              <a href="/blog" className="text-slate-600 hover:text-emerald-600 font-medium transition-colors">Blog</a>
               
               <button 
                 onClick={toggleLang}
@@ -842,6 +843,7 @@ export default function Home() {
               <a href="#testimonials" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 hover:bg-slate-50 rounded-md">{t.nav.testimonials}</a>
               <Link to="/resources" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 hover:bg-slate-50 rounded-md">{t.nav.resources}</Link>
               <Link to="/webinar" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 hover:bg-slate-50 rounded-md">{lang === 'vi' ? 'Sự kiện' : 'Events'}</Link>
+              <a href="/blog" onClick={() => setIsMenuOpen(false)} className="block px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 hover:bg-slate-50 rounded-md">Blog</a>
               <button 
                 onClick={() => { toggleLang(); setIsMenuOpen(false); }}
                 className="w-full text-left px-3 py-2 text-slate-600 font-medium hover:text-emerald-600 hover:bg-slate-50 rounded-md flex items-center gap-2"
@@ -1714,6 +1716,7 @@ export default function Home() {
                 <li><a href={lang === 'en' ? '/convertx-vs-agency/en' : '/convertx-vs-agency'} className="hover:text-white transition-colors">{t.footer.vsAgency}</a></li>
                 <li><a href="/#case-studies" className="hover:text-white transition-colors">{t.footer.c2}</a></li>
                 <li><a href="/#contact" className="hover:text-white transition-colors">{t.footer.c5}</a></li>
+                <li><a href="/blog" className="hover:text-white transition-colors">Blog</a></li>
               </ul>
             </div>
             
