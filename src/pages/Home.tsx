@@ -549,8 +549,8 @@ const getCaseStudies = (lang: Language): CaseStudy[] => [
     metric: '1M+',
     metricLabel: lang === 'vi' ? 'Lượt truy cập hàng tháng' : 'Monthly Website Visits',
     description: lang === 'vi'
-      ? 'Tạo ra doanh thu hàng năm 1 triệu USD và tổ chức thành công chuỗi sự kiện kéo dài 3 năm cho đơn vị dẫn đầu EdTech này.'
-      : 'Generated $1M ARR and successfully hosted a 3-year event series for this EdTech leader.',
+      ? 'Tổ chức thành công chuỗi sự kiện kéo dài 3 năm cho đơn vị dẫn đầu EdTech này.'
+      : 'Successfully hosted a 3-year event series for this EdTech leader.',
     tags: lang === 'vi' ? ['EdTech', 'Sự kiện', 'SEO'] : ['EdTech', 'Events', 'SEO'],
     fullStory: {
       challenge: lang === 'vi'
@@ -561,11 +561,9 @@ const getCaseStudies = (lang: Language): CaseStudy[] => [
         : 'We deployed a multi-channel growth strategy focusing on high-quality content, SEO optimization, and an annual conference series that positioned ClassIn as a thought leader in EdTech.',
       results: lang === 'vi' ? [
         'Đạt hơn 1 triệu lượt truy cập website hàng tháng trong vòng 18 tháng',
-        'Tạo ra 1 triệu USD doanh thu hàng năm được ghi nhận trực tiếp',
         'Thực hiện thành công 3 năm liên tiếp hội nghị thượng đỉnh "Tương lai Giáo dục"'
       ] : [
         'Reached 1M+ monthly website visits within 18 months',
-        'Generated $1M in directly attributed annual revenue',
         'Successfully executed 3 consecutive years of "Future of Education" summits'
       ]
     }
