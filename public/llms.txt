@@ -1,0 +1,29 @@
+# ConvertX
+
+> ConvertX is a Ho Chi Minh City-based B2B growth partner. It helps B2B SaaS and professional-services companies with Vietnam market entry, SEO and content, Google and LinkedIn Ads, Zalo and CRM automation (HubSpot, Zoho) and lead scoring.
+
+Website: https://convertx.biz
+Languages: English (https://convertx.biz/en) and Vietnamese (https://convertx.biz/)
+Sitemap: https://convertx.biz/sitemap.xml
+
+## Key pages (English)
+
+- [Home](https://convertx.biz/en): B2B growth partner for SaaS entering Vietnam.
+- [Pricing](https://convertx.biz/en/pricing): Fixed-scope projects and monthly programs for B2B SaaS teams, starting with a free Funnel Audit.
+- [ConvertX vs Traditional Agencies](https://convertx.biz/convertx-vs-agency/en): One growth system connecting content, inbound, AI automation and CRM, measured by business outcomes.
+- [Vietnam SaaS Market Entry and Go-to-Market Strategy](https://convertx.biz/en/vietnam-saas-market-entry): Positioning, SEO, Google and LinkedIn Ads, Zalo and CRM for SaaS entering Vietnam.
+- [SaaS Marketing Agency Vietnam](https://convertx.biz/en/saas-marketing-agency-vietnam): SEO and content, ads, demand generation and HubSpot lead scoring for B2B SaaS.
+- [Zalo CRM Integration and HubSpot/Zoho Automation](https://convertx.biz/en/services/zalo-automation-crm): Connect Zalo OA to HubSpot or Zoho CRM, with lead capture, scoring and follow-up.
+- [B2B SaaS Marketing in Vietnam: Growth Engine](https://convertx.biz/en/solutions/vietnam-saas-growth): Turning sign-ups into qualified pipeline for Vietnamese B2B SaaS companies.
+- [Vietnam Market Entry for SaaS: Growth Engine](https://convertx.biz/en/saas-vietnam-entry): Entering Vietnam with a pipeline, not just a translated website.
+- [B2B Lead Generation for Outsourcing and Service Firms](https://convertx.biz/en/solutions/outsourcing-b2b-services): Inbound lead flow for outsourcing, IT services and B2B service firms.
+- [B2B Lead Generation for Consultancies and Expert Firms](https://convertx.biz/en/solutions/consultancy-expert-firms): Expert content, case studies, account-based marketing and CRM for consultancies.
+
+## Key pages (Vietnamese)
+
+- [Trang chủ](https://convertx.biz/): Đối tác tăng trưởng B2B tại TP. Hồ Chí Minh.
+- [Marketing cho B2B SaaS tại Việt Nam](https://convertx.biz/giai-phap/saas-viet-nam): Growth Engine cho B2B SaaS Việt Nam.
+- [Đưa SaaS vào thị trường Việt Nam](https://convertx.biz/giai-phap/saas-nuoc-ngoai-vao-viet-nam): Growth Engine cho SaaS nước ngoài vào Việt Nam.
+- [Tạo khách hàng B2B cho công ty outsourcing và dịch vụ](https://convertx.biz/giai-phap/outsourcing-dich-vu-b2b): Growth Engine cho doanh nghiệp outsourcing và dịch vụ B2B.
+- [Tạo khách hàng B2B cho công ty tư vấn và chuyên gia](https://convertx.biz/giai-phap/tu-van-chuyen-gia): Growth Engine cho công ty tư vấn và chuyên gia.
+- [ConvertX vs Agency](https://convertx.biz/convertx-vs-agency): So sánh ConvertX với agency truyền thống.
