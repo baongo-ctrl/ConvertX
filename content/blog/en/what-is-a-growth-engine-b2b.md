@@ -102,7 +102,7 @@ The professional services version of the engine makes expertise visible: expert 
 
 Two client results that ConvertX reports publicly:
 
-- **ClassIn, a Singapore SaaS company that entered Vietnam.** A partnership that began in 2022, when ClassIn first entered Vietnam, using Growth Engine, the Thought Leadership Program and the B2B Event & Partnership Accelerator. ConvertX reports 200+ qualified leads per month and an 18% lead-to-customer conversion rate, as well as 1M+ monthly website visits. The work in 2023 and 2024 combined a CRM and data foundation, inbound content, a teacher community on Facebook and Zalo groups, and the CTE (Classroom Technology Exhibitor) event, which drew 509 to 535 registrations. A separate ClassIn case study on this blog covers the details.
+- **ClassIn, a Singapore SaaS company that entered Vietnam.** A partnership that began in 2022, when ClassIn first entered Vietnam, using Growth Engine, the Thought Leadership Program and the B2B Event & Partnership Accelerator. ConvertX reports 200+ qualified leads per month and an 18% lead-to-customer conversion rate, as well as 1M+ monthly website visits. The work in 2023 and 2024 combined a CRM and data foundation, inbound content, a teacher community on Facebook and Zalo groups, and the CTE (Classroom Technology Exhibitor) event, which drew 509 to 535 registrations. The [ClassIn case study](/blog/classin-case-study-vietnam-saas-market-entry) covers the details.
 - **cirCO, an office and flexible workspace provider.** A 5-year partnership using Growth Engine. cirCO wanted to move beyond individual walk-in customers to high-value corporate accounts. ConvertX reports a 150% increase in B2B lead volume in 6 months and a 40% reduction in cost per acquisition (CPA), achieved through LinkedIn ABM campaigns and an optimized lead nurturing process.
 
 These are results for specific clients, markets and time periods. They show what the system can do, not what any new company should expect.
@@ -130,4 +130,3 @@ Start by finding where your funnel loses qualified buyers. ConvertX offers a fre
 
 **Next step:** [Request a free Funnel Audit](https://convertx.biz/en/pricing) if you are entering a new market or ready to scale and want to accelerate growth.
 
-Related guides planned for this blog include a plain-language explanation of the Funnel Audit and a method for qualifying B2B SaaS leads.

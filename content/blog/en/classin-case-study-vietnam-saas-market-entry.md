@@ -143,4 +143,4 @@ ClassIn fits ConvertX's new-market-entry profile: a company with a product that 
 
 **Next step:** [Request a free Funnel Audit](https://convertx.biz/en/pricing) to see where your funnel loses qualified buyers before you plan your market entry.
 
-Related guides planned for this blog cover a Vietnam market-entry playbook for foreign SaaS and an explanation of what a Growth Engine is.
+For the framework behind this work, read [What Is a Growth Engine? A B2B Lead-to-Deal System Explained](/blog/what-is-a-growth-engine-b2b).
