@@ -9,6 +9,7 @@ import Seo from '../components/Seo';
 import HoneypotField from '../components/HoneypotField';
 import { gateSubmission, parseResourceEmail, recordSubmission } from '../lib/formGuard';
 import { submitHubSpotResource } from '../lib/hubspotSubmit';
+import { trackLead } from '../lib/analytics';
 
 const resources = [
   {
@@ -123,6 +124,7 @@ export default function Resources() {
         resourceTitle,
       });
 
+      trackLead('resource_download', 'vi');
       setIsSuccess(true);
       window.open(selectedResource.link, '_blank', 'noopener,noreferrer');
       

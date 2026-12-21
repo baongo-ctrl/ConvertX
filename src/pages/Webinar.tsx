@@ -17,6 +17,7 @@ import {
   readZaloOptIn,
   submitHubSpotEvent,
 } from '../lib/hubspotSubmit';
+import { trackLead } from '../lib/analytics';
 import HubSpotExtraFields from '../components/HubSpotExtraFields';
 
 export default function Webinar() {
@@ -122,6 +123,7 @@ export default function Webinar() {
         zaloOptIn: readZaloOptIn(formData),
         formType: 'webinar_registration',
       });
+      trackLead('webinar', 'vi');
       setFormStatus('success');
     } catch (error) {
       console.error('Error submitting form:', error);

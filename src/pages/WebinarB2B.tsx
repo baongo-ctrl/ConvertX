@@ -17,6 +17,7 @@ import {
   readZaloOptIn,
   submitHubSpotEvent,
 } from '../lib/hubspotSubmit';
+import { trackLead } from '../lib/analytics';
 import HubSpotExtraFields from '../components/HubSpotExtraFields';
 
 export default function WebinarB2B() {
@@ -100,6 +101,7 @@ export default function WebinarB2B() {
         zaloOptIn: readZaloOptIn(formData),
         formType: 'webinar_b2b_document_download',
       });
+      trackLead('webinar', 'vi');
       setFormStatus('success');
       openMaterials();
     } catch (error) {

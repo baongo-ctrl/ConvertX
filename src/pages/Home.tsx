@@ -45,6 +45,7 @@ import {
   readZaloOptIn,
   submitHubSpotContact,
 } from '../lib/hubspotSubmit';
+import { trackLead } from '../lib/analytics';
 import HubSpotExtraFields from '../components/HubSpotExtraFields';
 import { useLanguage, type Language } from '../lib/useLanguage';
 
@@ -765,6 +766,7 @@ export default function Home() {
         zaloOptIn: readZaloOptIn(formData),
         language: lang,
       });
+      trackLead('home_contact', lang === 'en' ? 'en' : 'vi');
       setFormStatus('success');
     } catch (error) {
       console.error('Error submitting form:', error);
