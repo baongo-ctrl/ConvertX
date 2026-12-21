@@ -9,6 +9,7 @@ import Seo from '../components/Seo';
 import HoneypotField from '../components/HoneypotField';
 import { gateSubmission, parseResourceEmail, recordSubmission } from '../lib/formGuard';
 import { submitHubSpotResource } from '../lib/hubspotSubmit';
+import { trackLead } from '../lib/analytics';
 
 const resources = [
   {
@@ -123,6 +124,7 @@ export default function Resources() {
         resourceTitle,
       });
 
+      trackLead('resource_download', 'vi');
       setIsSuccess(true);
       window.open(selectedResource.link, '_blank', 'noopener,noreferrer');
       
@@ -262,6 +264,16 @@ export default function Resources() {
             Liên hệ tư vấn ngay
             <ArrowRight className="w-5 h-5" />
           </Link>
+          <p className="mt-10 text-emerald-50 text-base">
+            Giải pháp theo ngành:{' '}
+            <a href="/giai-phap/saas-viet-nam" className="underline hover:text-white">Marketing cho B2B SaaS tại Việt Nam</a>
+            {' · '}
+            <a href="/giai-phap/saas-nuoc-ngoai-vao-viet-nam" className="underline hover:text-white">Đưa SaaS vào thị trường Việt Nam</a>
+            {' · '}
+            <a href="/giai-phap/outsourcing-dich-vu-b2b" className="underline hover:text-white">Outsourcing và dịch vụ B2B</a>
+            {' · '}
+            <a href="/giai-phap/tu-van-chuyen-gia" className="underline hover:text-white">Tư vấn và chuyên gia</a>
+          </p>
         </div>
       </section>
 

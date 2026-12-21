@@ -135,7 +135,7 @@ ClassIn used Facebook and Zalo groups for its community, and set referral goals 
 
 The plan set quarterly targets for team, product launch, conversion, community, new channels and events. Regular targets make it possible to see which pillar is working.
 
-For a fuller view of this path, see the ConvertX page on [Vietnam market entry for SaaS](https://convertx.biz/en/vietnam-saas-market-entry).
+For a fuller view of this path, see the ConvertX page on [Vietnam market entry for SaaS](https://convertx.biz/en/vietnam-saas-market-entry). For foreign SaaS teams, see [Vietnam Market Entry for SaaS: Growth Engine](/en/saas-vietnam-entry).
 
 ## Is this approach right for your company?
 

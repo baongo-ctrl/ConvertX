@@ -6,6 +6,7 @@ import { db } from '../firebase';
 import HoneypotField from './HoneypotField';
 import { gateSubmission, parseChat, recordSubmission } from '../lib/formGuard';
 import { submitHubSpotChat } from '../lib/hubspotSubmit';
+import { trackLead } from '../lib/analytics';
 
 export default function LiveChat() {
   const [isOpen, setIsOpen] = useState(false);
@@ -72,6 +73,7 @@ export default function LiveChat() {
           message: parsed.message,
         });
 
+        trackLead('chat', 'vi');
         setIsSent(true);
         // Reset after a delay
         setTimeout(() => {

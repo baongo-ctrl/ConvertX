@@ -371,6 +371,34 @@
     }
   }
 
+
+  /**
+   * Lead tracking: push a GA4 recommended event to the GTM dataLayer after a real,
+   * successful form submission. Never throws. Call it only on the success path
+   * (not for honeypot, validation errors or throttled attempts).
+   * Payload: { event: 'generate_lead', form_name, page_path, language }
+   */
+  function trackLead(formName, extra) {
+    try {
+      var lang = (document.documentElement.getAttribute('lang') || '').toLowerCase();
+      window.dataLayer = window.dataLayer || [];
+      var payload = {
+        event: 'generate_lead',
+        form_name: String(formName || ''),
+        page_path: window.location.pathname,
+        language: lang.indexOf('vi') === 0 ? 'vi' : 'en'
+      };
+      if (extra && typeof extra === 'object') {
+        for (var k in extra) {
+          if (Object.prototype.hasOwnProperty.call(extra, k) && !(k in payload)) payload[k] = extra[k];
+        }
+      }
+      window.dataLayer.push(payload);
+    } catch (err) {
+      console.warn('[trackLead] failed:', err);
+    }
+  }
+
   function init() {
     captureAttribution();
     bindPackageCtas();
@@ -384,6 +412,7 @@
 
   window.CXHubSpot = {
     submit: submit,
+    trackLead: trackLead,
     captureAttribution: captureAttribution,
     setPackageInterest: setPackageInterest,
     getPackageInterest: getPackageInterest,

@@ -89,12 +89,12 @@ The usual B2B SaaS bottleneck is plenty of sign-ups, demo requests and trials bu
 
 There are two different starting points:
 
-- **Vietnamese SaaS scaling up.** In ConvertX's experience, most B2B SaaS companies in Vietnam grow through their sales team and personal relationships rather than product-led growth. That works at small scale. To scale, the sales team needs a steady flow of leads from the right decision-makers, more than personal networks can supply, and marketing becomes a required part of the sales system.
-- **Foreign SaaS entering Vietnam.** Product quality is not enough on its own. These companies need a strong local sales team and a brand that shows up online and offline, through Vietnamese-language content, LinkedIn, Zalo, events and webinars. The ConvertX page on [Vietnam market entry for SaaS](https://convertx.biz/en/vietnam-saas-market-entry) describes this path.
+- **Vietnamese SaaS scaling up.** In ConvertX's experience, most B2B SaaS companies in Vietnam grow through their sales team and personal relationships rather than product-led growth. That works at small scale. To scale, the sales team needs a steady flow of leads from the right decision-makers, more than personal networks can supply, and marketing becomes a required part of the sales system. See [B2B SaaS marketing in Vietnam](/en/solutions/vietnam-saas-growth).
+- **Foreign SaaS entering Vietnam.** Product quality is not enough on its own. These companies need a strong local sales team and a brand that shows up online and offline, through Vietnamese-language content, LinkedIn, Zalo, events and webinars. The ConvertX page on [Vietnam market entry for SaaS](https://convertx.biz/en/vietnam-saas-market-entry) describes this path. See also [Vietnam Market Entry for SaaS: Growth Engine](/en/saas-vietnam-entry).
 
 ## How does a growth engine work for professional services firms?
 
-Outsourcing, IT services and consultancy firms sell on trust and proven expertise. Their typical bottleneck is dependence on salespeople or paid ads, with no passive flow of clients who find them, so the founder keeps going out to look for clients.
+Outsourcing, IT services and consultancy firms sell on trust and proven expertise. Their typical bottleneck is dependence on salespeople or paid ads, with no passive flow of clients who find them, so the founder keeps going out to look for clients. See [lead generation for outsourcing and service firms](/en/solutions/outsourcing-b2b-services) and [lead generation for consultancies and expert firms](/en/solutions/consultancy-expert-firms).
 
 The professional services version of the engine makes expertise visible: expert content, founder thought leadership, webinars and case studies, connected to the same capture, follow-up and CRM layers. GeekUp, a software outsourcing firm, is one example. ConvertX combined Growth Engine with CRM optimization, an expert content series and webinars, and GeekUp became a strategic software outsourcing partner for numerous large corporations.
 

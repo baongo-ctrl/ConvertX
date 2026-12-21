@@ -45,6 +45,7 @@ import {
   readZaloOptIn,
   submitHubSpotContact,
 } from '../lib/hubspotSubmit';
+import { trackLead } from '../lib/analytics';
 import HubSpotExtraFields from '../components/HubSpotExtraFields';
 import { useLanguage, type Language } from '../lib/useLanguage';
 
@@ -765,6 +766,7 @@ export default function Home() {
         zaloOptIn: readZaloOptIn(formData),
         language: lang,
       });
+      trackLead('home_contact', lang === 'en' ? 'en' : 'vi');
       setFormStatus('success');
     } catch (error) {
       console.error('Error submitting form:', error);
@@ -1738,6 +1740,16 @@ export default function Home() {
             </div>
           </div>
           
+          <div className="mb-12">
+            <h4 className="text-white font-semibold mb-4">Giải pháp</h4>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              <li><a href="/giai-phap/saas-viet-nam" className="hover:text-white transition-colors">Marketing cho B2B SaaS tại Việt Nam</a></li>
+              <li><a href="/giai-phap/saas-nuoc-ngoai-vao-viet-nam" className="hover:text-white transition-colors">Đưa SaaS vào thị trường Việt Nam</a></li>
+              <li><a href="/giai-phap/outsourcing-dich-vu-b2b" className="hover:text-white transition-colors">Outsourcing và dịch vụ B2B</a></li>
+              <li><a href="/giai-phap/tu-van-chuyen-gia" className="hover:text-white transition-colors">Tư vấn và chuyên gia</a></li>
+            </ul>
+          </div>
+
           <div className="pt-8 border-t border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
             <p>&copy; {new Date().getFullYear()} ConvertX. {t.footer.rights}</p>
             <div className="flex gap-6">

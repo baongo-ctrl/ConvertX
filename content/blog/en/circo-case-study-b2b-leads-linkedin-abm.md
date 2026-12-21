@@ -104,7 +104,7 @@ cirCO is a business services company, not a software company, and its lessons ap
 4. **Measure cost per acquisition, not only lead count.** It tells you whether growth is efficient.
 5. **Plan for years, not weeks.** Corporate demand compounds when the system keeps running.
 
-If your firm still depends on the founder or a few salespeople to find every client, the same principles apply. For the framework behind this work, read [What Is a Growth Engine? A B2B Lead-to-Deal System Explained](/blog/what-is-a-growth-engine-b2b). For a SaaS example, see the [ClassIn case study](/blog/classin-case-study-vietnam-saas-market-entry).
+If your firm still depends on the founder or a few salespeople to find every client, the same principles apply. For the framework behind this work, read [What Is a Growth Engine? A B2B Lead-to-Deal System Explained](/blog/what-is-a-growth-engine-b2b). For a SaaS example, see the [ClassIn case study](/blog/classin-case-study-vietnam-saas-market-entry). For how ConvertX works with service firms, see [lead generation for outsourcing and service firms](/en/solutions/outsourcing-b2b-services) and [lead generation for consultancies and expert firms](/en/solutions/consultancy-expert-firms).
 
 ## What does a LinkedIn ABM program for a services business involve?
 

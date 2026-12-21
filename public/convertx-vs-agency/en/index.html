@@ -556,6 +556,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div style="text-align:right">
       <p>Your tech-focused B2B growth partner · Ho Chi Minh City</p>
       <p><a href="/en" style="color:var(--green)">convertx.biz</a> · <a href="/en/pricing">Pricing</a> · <a href="https://convertx.biz/privacy">Privacy Policy</a> · <a href="/blog">Blog</a> · © 2026 ConvertX</p>
+      <p class="tag" style="margin-top:8px">Solutions: <a href="/en/solutions/vietnam-saas-growth">B2B SaaS marketing in Vietnam</a> · <a href="/en/saas-vietnam-entry">SaaS market entry: Growth Engine</a> · <a href="/en/solutions/outsourcing-b2b-services">Lead generation for outsourcing firms</a> · <a href="/en/solutions/consultancy-expert-firms">Lead generation for consultancies</a></p>
     </div>
   </div>
 </footer>
@@ -599,6 +600,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if(window.CXHubSpot&&window.CXHubSpot.appendUtmFields){window.CXHubSpot.appendUtmFields(body);}
     btn.disabled=true; btn.textContent="Sending..."; stamp(now);
     try{await fetch(CX_CONTACT_URL,{method:"POST",mode:"no-cors",body:body});}catch(ex){console.error("Error submitting form:",ex);} try{if(window.CXHubSpot)await window.CXHubSpot.submit("contact",form);}catch(ex){console.warn("[HubSpot]",ex);}
+    try{if(window.CXHubSpot&&window.CXHubSpot.trackLead)window.CXHubSpot.trackLead("vs_agency_en_contact");}catch(ex){}
     form.hidden=true; ok.hidden=false; /* the homepage also shows success on network errors (no-cors) */
   });
 })();
