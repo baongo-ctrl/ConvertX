@@ -2,8 +2,8 @@
 title: "How Enterprise Buyers Choose a Software Outsourcing Partner in Vietnam"
 slug: how-enterprises-choose-software-outsourcing-partner-vietnam
 lang: en
-date: 2027-02-12
-updated: 2027-02-12
+date: 2027-01-14
+updated: 2027-01-14
 category: b2b-professional-services
 excerpt: "How enterprise buyers research, shortlist and select a software outsourcing partner in Vietnam, and what outsourcing firms should do at each step."
 author: ConvertX

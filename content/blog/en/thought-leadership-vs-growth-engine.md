@@ -2,8 +2,8 @@
 title: "Thought Leadership Program vs Growth Engine: Which Does an Expertise-Led Firm Need First?"
 slug: thought-leadership-vs-growth-engine
 lang: en
-date: 2027-03-30
-updated: 2027-03-30
+date: 2027-02-02
+updated: 2027-02-02
 category: b2b-professional-services
 excerpt: "Should a consulting firm start with founder thought leadership or a lead generation system? A comparison of the Thought Leadership Program and Growth Engine."
 author: ConvertX

@@ -2,8 +2,8 @@
 title: "Client Stories: GeekUp and Wego Coffee Solution"
 slug: client-stories-geekup-wego-coffee-solution
 lang: en
-date: 2027-04-09
-updated: 2027-04-09
+date: 2027-02-05
+updated: 2027-02-05
 category: case-studies
 excerpt: "How GeekUp, a software outsourcing firm, and Wego Coffee Solution, a B2B coffee solutions company, worked with ConvertX, and what services firms can learn."
 author: ConvertX

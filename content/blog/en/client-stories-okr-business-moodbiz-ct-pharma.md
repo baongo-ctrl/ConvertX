@@ -2,8 +2,8 @@
 title: "Client Stories: OKR Business, MoodBiz and CT Pharma"
 slug: client-stories-okr-business-moodbiz-ct-pharma
 lang: en
-date: 2027-04-13
-updated: 2027-04-13
+date: 2027-02-08
+updated: 2027-02-08
 category: case-studies
 excerpt: "How OKR Business, MoodBiz and CT Pharma work with ConvertX on Growth Engine, events and webinars, and B2B Launch Kit, and what expertise-led firms can learn."
 author: ConvertX

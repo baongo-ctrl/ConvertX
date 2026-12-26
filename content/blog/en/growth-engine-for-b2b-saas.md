@@ -2,8 +2,8 @@
 title: "Growth Engine for B2B SaaS: What Is Included and How Success Is Measured"
 slug: growth-engine-for-b2b-saas
 lang: en
-date: 2027-03-19
-updated: 2027-03-19
+date: 2027-01-28
+updated: 2027-01-28
 category: b2b-saas-growth
 excerpt: "What ConvertX's Growth Engine for B2B SaaS includes, from lead scoring and ABM to Zalo follow-up and CRM sync, and how success is measured."
 author: ConvertX

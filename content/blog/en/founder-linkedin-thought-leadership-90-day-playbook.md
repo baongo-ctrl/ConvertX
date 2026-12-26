@@ -2,8 +2,8 @@
 title: "Founder-Led Thought Leadership on LinkedIn: A 90-Day Playbook for B2B Leaders"
 slug: founder-linkedin-thought-leadership-90-day-playbook
 lang: en
-date: 2027-03-05
-updated: 2027-03-05
+date: 2027-01-22
+updated: 2027-01-22
 category: inbound-content
 excerpt: "A 90-day LinkedIn thought leadership playbook for B2B founders: positioning, content pillars, a weekly rhythm, engagement and turning attention into clients."
 author: ConvertX

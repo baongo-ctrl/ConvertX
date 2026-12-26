@@ -2,8 +2,8 @@
 title: "Questions to Ask a Vietnam Growth Partner Before You Hire One (for Global Teams)"
 slug: questions-to-ask-vietnam-growth-partner
 lang: en
-date: 2027-04-06
-updated: 2027-04-06
+date: 2027-02-04
+updated: 2027-02-04
 category: b2b-saas-growth
 excerpt: "Questions global teams should ask a Vietnam growth partner before hiring: market knowledge, scope, language, channels, proof, reporting and control."
 author: ConvertX

@@ -2,8 +2,8 @@
 title: "When Does a Sales-Led SaaS Need Marketing? 7 Signs It Is Time to Scale Beyond Relationships"
 slug: when-sales-led-saas-needs-marketing
 lang: en
-date: 2027-01-12
-updated: 2027-01-12
+date: 2027-01-01
+updated: 2027-01-01
 category: b2b-saas-growth
 excerpt: "Seven signs a sales-led B2B SaaS company has outgrown relationships alone and needs marketing to feed its sales team with qualified decision-makers."
 author: ConvertX

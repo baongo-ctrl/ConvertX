@@ -2,8 +2,8 @@
 title: "How B2B Buyers in Vietnam Buy: The Hybrid Online and Offline Journey"
 slug: how-b2b-buyers-in-vietnam-buy
 lang: en
-date: 2027-01-05
-updated: 2027-01-05
+date: 2026-12-30
+updated: 2026-12-30
 category: inbound-content
 excerpt: "B2B buyers in Vietnam research online, decide through relationships and follow up on Zalo. How the hybrid journey works and how to design for it."
 author: ConvertX

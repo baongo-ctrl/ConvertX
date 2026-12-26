@@ -2,8 +2,8 @@
 title: "Growth Engine for Outsourcing and IT Services Firms: What Is Included"
 slug: growth-engine-for-outsourcing-it-services
 lang: en
-date: 2027-03-26
-updated: 2027-03-26
+date: 2027-02-01
+updated: 2027-02-01
 category: b2b-professional-services
 excerpt: "What ConvertX's Growth Engine includes for outsourcing, IT services and B2B service firms: expertise-led inbound, ABM, CRM, Zalo follow-up and reporting."
 author: ConvertX

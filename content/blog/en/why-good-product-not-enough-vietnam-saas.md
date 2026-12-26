@@ -2,8 +2,8 @@
 title: "In Vietnam, a Good Product Is Not Enough: Why Foreign SaaS Needs Local Sales and Brand"
 slug: why-good-product-not-enough-vietnam-saas
 lang: en
-date: 2027-01-08
-updated: 2027-01-08
+date: 2026-12-31
+updated: 2026-12-31
 category: b2b-saas-growth
 excerpt: "Why strong foreign SaaS products struggle to sell in Vietnam, and why winning here takes a local sales team and a brand that shows up online and offline."
 author: ConvertX

@@ -2,8 +2,8 @@
 title: "Why IT Outsourcing Firms in Vietnam Stay Dependent on Founder-Led Sales, and How Inbound Changes It"
 slug: it-outsourcing-founder-led-sales-inbound
 lang: en
-date: 2026-12-29
-updated: 2026-12-29
+date: 2026-12-28
+updated: 2026-12-28
 category: b2b-professional-services
 excerpt: "Why many IT outsourcing firms in Vietnam rely on the founder to find clients, and how an inbound system built on expertise changes where deals come from."
 author: ConvertX

@@ -2,8 +2,8 @@
 title: "B2B Webinars and Events in Vietnam: How to Turn Them into Qualified Sales Opportunities"
 slug: b2b-webinars-events-vietnam-qualified-pipeline
 lang: en
-date: 2027-02-23
-updated: 2027-02-23
+date: 2027-01-19
+updated: 2027-01-19
 category: events-webinars
 excerpt: "How to plan B2B webinars and events in Vietnam that produce qualified sales opportunities, not just attendance: before, during and after checklists."
 author: ConvertX

@@ -2,8 +2,8 @@
 title: "Referral-Only Growth: Why Consulting Firms Plateau and What Replaces It"
 slug: consulting-firm-referral-growth-plateau
 lang: en
-date: 2027-01-01
-updated: 2027-01-01
+date: 2026-12-29
+updated: 2026-12-29
 category: b2b-professional-services
 excerpt: "Referrals build consulting firms but rarely scale them. Why referral-only growth plateaus and how expertise-led firms build a steady source of new clients."
 author: ConvertX

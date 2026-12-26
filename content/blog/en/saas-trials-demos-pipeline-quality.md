@@ -2,8 +2,8 @@
 title: "Too Many Trials, Too Few Buyers: Why Pipeline Quality Drops as a SaaS Scales"
 slug: saas-trials-demos-pipeline-quality
 lang: en
-date: 2027-01-29
-updated: 2027-01-29
+date: 2027-01-08
+updated: 2027-01-08
 category: b2b-saas-growth
 excerpt: "Why SaaS trials and demo requests grow while qualified buyers do not, and how to fix pipeline quality with capture, scoring and follow-up."
 author: ConvertX

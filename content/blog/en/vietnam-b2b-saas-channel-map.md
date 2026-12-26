@@ -2,8 +2,8 @@
 title: "A Vietnam Go-to-Market Channel Map for B2B SaaS: LinkedIn, Zalo, Events, Search and Partners"
 slug: vietnam-b2b-saas-channel-map
 lang: en
-date: 2027-02-26
-updated: 2027-02-26
+date: 2027-01-20
+updated: 2027-01-20
 category: b2b-saas-growth
 excerpt: "Which go-to-market channels work for B2B SaaS in Vietnam, what each one does in the funnel and how to combine search, LinkedIn, Zalo, events and partners."
 author: ConvertX
