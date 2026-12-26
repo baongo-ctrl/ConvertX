@@ -2,8 +2,8 @@
 title: "What Is a Funnel Audit? What We Check and What You Get"
 slug: what-is-a-funnel-audit
 lang: en
-date: 2027-01-15
-updated: 2027-01-15
+date: 2027-01-04
+updated: 2027-01-04
 category: inbound-content
 excerpt: "A Funnel Audit reviews your B2B lead-to-deal funnel and shows where qualified buyers drop out. What ConvertX checks, what you receive and how to prepare."
 author: ConvertX

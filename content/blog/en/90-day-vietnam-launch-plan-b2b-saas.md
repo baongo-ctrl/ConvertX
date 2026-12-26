@@ -2,8 +2,8 @@
 title: "The 90-Day Vietnam Launch Plan for a B2B SaaS: Research, Launch, Pipeline"
 slug: 90-day-vietnam-launch-plan-b2b-saas
 lang: en
-date: 2027-03-23
-updated: 2027-03-23
+date: 2027-01-29
+updated: 2027-01-29
 category: b2b-saas-growth
 excerpt: "A 90-day plan for launching a B2B SaaS in Vietnam: research and positioning, Vietnamese brand presence and Zalo, then pipeline through inbound, ads, events and CRM."
 author: ConvertX

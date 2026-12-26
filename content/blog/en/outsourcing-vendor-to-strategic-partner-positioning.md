@@ -2,8 +2,8 @@
 title: "From Outsourcing Vendor to Strategic Partner: How Positioning Changes the Deals You Win"
 slug: outsourcing-vendor-to-strategic-partner-positioning
 lang: en
-date: 2027-01-26
-updated: 2027-01-26
+date: 2027-01-07
+updated: 2027-01-07
 category: b2b-professional-services
 excerpt: "Why outsourcing firms compete on rates when they look like every other vendor, and how positioning as a strategic product partner changes the deals they win."
 author: ConvertX

@@ -2,8 +2,8 @@
 title: "From Founder Brand to Firm Brand: How Consultancies Scale Beyond the Founder"
 slug: founder-brand-to-firm-brand-consultancy
 lang: en
-date: 2027-04-27
-updated: 2027-04-27
+date: 2027-02-12
+updated: 2027-02-12
 category: b2b-professional-services
 excerpt: "How consulting firms build a brand that does not depend on the founder: codified methods, visible experts, firm-level proof and systems that run without one person."
 author: ConvertX

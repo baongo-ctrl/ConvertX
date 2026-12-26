@@ -2,8 +2,8 @@
 title: "B2B Thought Leadership for Expertise-Led Firms: What It Is and What It Is Not"
 slug: b2b-thought-leadership-expertise-led-firms
 lang: en
-date: 2027-02-02
-updated: 2027-02-02
+date: 2027-01-11
+updated: 2027-01-11
 category: inbound-content
 excerpt: "B2B thought leadership is useful, specific insight from real experts that helps buyers decide. What it is, what it is not and how it generates clients."
 author: ConvertX

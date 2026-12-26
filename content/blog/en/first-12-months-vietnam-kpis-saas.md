@@ -2,8 +2,8 @@
 title: "What to Measure in Your First 12 Months in Vietnam: SQLs, Pipeline and Sales Cycle"
 slug: first-12-months-vietnam-kpis-saas
 lang: en
-date: 2027-04-20
-updated: 2027-04-20
+date: 2027-02-10
+updated: 2027-02-10
 category: b2b-saas-growth
 excerpt: "Which KPIs a SaaS company should track in its first 12 months in Vietnam, from leading indicators to SQLs, pipeline, sales cycle, CAC and retention."
 author: ConvertX

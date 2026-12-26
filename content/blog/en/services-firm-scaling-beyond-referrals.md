@@ -2,8 +2,8 @@
 title: "Scaling Beyond Referrals: Building a Multi-Channel Inbound Engine for a Growing Services Firm"
 slug: services-firm-scaling-beyond-referrals
 lang: en
-date: 2027-04-23
-updated: 2027-04-23
+date: 2027-02-11
+updated: 2027-02-11
 category: b2b-professional-services
 excerpt: "How a growing services firm builds a multi-channel inbound engine beyond referrals: which channels to add, in what order, and how to connect them."
 author: ConvertX

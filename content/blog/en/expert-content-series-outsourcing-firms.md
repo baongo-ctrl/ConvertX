@@ -2,8 +2,8 @@
 title: "Expert Content Series for Outsourcing Firms: Turning Engineers' Knowledge into Pipeline"
 slug: expert-content-series-outsourcing-firms
 lang: en
-date: 2027-03-02
-updated: 2027-03-02
+date: 2027-01-21
+updated: 2027-01-21
 category: inbound-content
 excerpt: "How outsourcing and IT services firms turn engineers' knowledge into an expert content series that builds trust with enterprise buyers and creates pipeline."
 author: ConvertX

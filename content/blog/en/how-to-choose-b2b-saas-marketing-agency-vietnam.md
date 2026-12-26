@@ -2,8 +2,8 @@
 title: "How to Choose a B2B SaaS Marketing Agency in Vietnam: 10 Questions to Ask"
 slug: how-to-choose-b2b-saas-marketing-agency-vietnam
 lang: en
-date: 2027-04-02
-updated: 2027-04-02
+date: 2027-02-03
+updated: 2027-02-03
 category: b2b-saas-growth
 excerpt: "Ten questions to ask before hiring a B2B SaaS marketing agency in Vietnam, covering metrics, sales alignment, CRM, Zalo, proof and ownership."
 author: ConvertX

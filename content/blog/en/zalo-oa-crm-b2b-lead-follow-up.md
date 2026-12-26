@@ -2,8 +2,8 @@
 title: "Zalo OA + CRM for B2B Sales: How to Automate Lead Follow-up in Vietnam"
 slug: zalo-oa-crm-b2b-lead-follow-up
 lang: en
-date: 2027-01-19
-updated: 2027-01-19
+date: 2027-01-05
+updated: 2027-01-05
 category: ai-automation
 excerpt: "How to connect a Zalo Official Account to HubSpot or Zoho CRM so every B2B lead in Vietnam is captured, scored and followed up on time."
 author: ConvertX

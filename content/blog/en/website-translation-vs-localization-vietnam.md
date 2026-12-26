@@ -2,8 +2,8 @@
 title: "Why Translating Your Website Is Not Localizing: What Vietnamese B2B Buyers Expect"
 slug: website-translation-vs-localization-vietnam
 lang: en
-date: 2027-01-22
-updated: 2027-01-22
+date: 2027-01-06
+updated: 2027-01-06
 category: b2b-saas-growth
 excerpt: "A translated website is not a localized offer. What Vietnamese B2B buyers look for on a SaaS website and how to localize trust, not just language."
 author: ConvertX

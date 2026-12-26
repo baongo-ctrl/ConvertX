@@ -2,8 +2,8 @@
 title: "Building a Sales Pipeline in a New Market: What Your Vietnam Sales Team Needs to Succeed"
 slug: build-sales-pipeline-new-market-vietnam
 lang: en
-date: 2027-03-12
-updated: 2027-03-12
+date: 2027-01-26
+updated: 2027-01-26
 category: b2b-saas-growth
 excerpt: "What a sales team in a new market needs to build pipeline: ICP and playbooks, local sales materials, pre-qualified leads, CRM and structured follow-up."
 author: ConvertX

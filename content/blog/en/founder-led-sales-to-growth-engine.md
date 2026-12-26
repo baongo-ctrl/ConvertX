@@ -2,8 +2,8 @@
 title: "From Founder-Led Sales to a Systematic Growth Engine"
 slug: founder-led-sales-to-growth-engine
 lang: en
-date: 2027-02-05
-updated: 2027-02-05
+date: 2027-01-12
+updated: 2027-01-12
 category: inbound-content
 excerpt: "How B2B SaaS and services companies move from founder-led sales to a systematic growth engine: what to hand over first and how to keep what works."
 author: ConvertX

@@ -2,8 +2,8 @@
 title: "How to Qualify B2B SaaS Leads: A Lead Scoring Framework That Separates Decision-Makers from Everyone Else"
 slug: b2b-saas-lead-scoring-framework
 lang: en
-date: 2027-02-16
-updated: 2027-02-16
+date: 2027-01-15
+updated: 2027-01-15
 category: ai-automation
 excerpt: "A practical lead scoring framework for B2B SaaS: how to combine fit and behavior so sales talks to decision-makers, not students and freelancers."
 author: ConvertX

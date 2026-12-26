@@ -131,7 +131,7 @@ To unpublish, set `draft: true` or remove the file. To correct a post, edit it a
 
 ## Scheduled publishing
 
-Posts can be merged ahead of time and go live on their `date`. Current plan: 2 posts a week, on Tuesday and Friday, starting 2026-12-18.
+Posts can be merged ahead of time and go live on their `date`. Current plan: 5 posts a week, Monday to Friday, from 2026-12-28 to 2027-02-12 (the posts scheduled for 2026-12-18, 2026-12-22 and 2026-12-25 are already live).
 
 ### How it works
 

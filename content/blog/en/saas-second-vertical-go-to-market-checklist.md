@@ -2,8 +2,8 @@
 title: "Scaling into a Second Vertical: A Go-to-Market Checklist for Vietnamese B2B SaaS"
 slug: saas-second-vertical-go-to-market-checklist
 lang: en
-date: 2027-04-16
-updated: 2027-04-16
+date: 2027-02-09
+updated: 2027-02-09
 category: b2b-saas-growth
 excerpt: "A go-to-market checklist for Vietnamese B2B SaaS companies expanding into a second vertical: validate, adapt positioning and proof, then build the pipeline."
 author: ConvertX

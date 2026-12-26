@@ -2,8 +2,8 @@
 title: "Vietnam Market-Entry Models for SaaS: Sell from Overseas, Local Hire, Partner or Local Entity"
 slug: vietnam-market-entry-models-saas
 lang: en
-date: 2027-02-09
-updated: 2027-02-09
+date: 2027-01-13
+updated: 2027-01-13
 category: b2b-saas-growth
 excerpt: "Compare four ways a SaaS company can enter Vietnam: selling from overseas, local hires via an EOR, a local partner or reseller, or a local entity."
 author: ConvertX

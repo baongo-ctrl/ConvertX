@@ -2,8 +2,8 @@
 title: "How B2B Clients Evaluate a Consultant Online Before They Ever Reach Out"
 slug: how-b2b-clients-evaluate-consultants-online
 lang: en
-date: 2027-02-19
-updated: 2027-02-19
+date: 2027-01-18
+updated: 2027-01-18
 category: b2b-professional-services
 excerpt: "Before contacting a consultant, B2B clients check expertise, proof and people online. What they look for and how expertise-led firms can prepare."
 author: ConvertX

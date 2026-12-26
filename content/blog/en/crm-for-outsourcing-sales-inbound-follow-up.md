@@ -2,8 +2,8 @@
 title: "CRM for Outsourcing Sales: Making Sure Every Inbound Lead Gets Followed Up"
 slug: crm-for-outsourcing-sales-inbound-follow-up
 lang: en
-date: 2027-03-16
-updated: 2027-03-16
+date: 2027-01-27
+updated: 2027-01-27
 category: ai-automation
 excerpt: "A CRM checklist for outsourcing and IT services firms: stages, ownership, response times and automation so every inbound lead gets followed up."
 author: ConvertX

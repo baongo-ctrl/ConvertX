@@ -2,8 +2,8 @@
 title: "Case Studies Without Revealing Client Secrets: How Expertise-Led Firms Prove Results"
 slug: consulting-case-studies-client-confidentiality
 lang: en
-date: 2027-03-09
-updated: 2027-03-09
+date: 2027-01-25
+updated: 2027-01-25
 category: b2b-professional-services
 excerpt: "How consulting and expertise-led firms publish credible case studies without revealing confidential client details: formats, a template and what to avoid."
 author: ConvertX
